@@ -81,7 +81,7 @@ jobs:
       WRT_IP: 192.168.10.1
       WRT_PW: none
       WRT_REPO: https://github.com/VIKINGYFY/immortalwrt.git
-      WRT_BRANCH: main
+      WRT_BRANCH: owrt
       WRT_SOURCE: VIKINGYFY/immortalwrt
       WRT_PACKAGE: ${{inputs.PACKAGE}}
       WRT_TEST: ${{inputs.TEST || false}}
@@ -143,7 +143,7 @@ jobs:
         平台：\`$TARGET\`
 
         源码：https://github.com/VIKINGYFY/immortalwrt.git
-        分支：\`main\`
+        分支：\`owrt\`
         EOF
 
         # 5. (Re)create release using the Passwall version as the tag
